@@ -1,0 +1,15 @@
+# Arquivos de dados brutos / CSVs
+*.csv
+bases_origem/*.csv
+
+# Anotações e roteiro de trabalho local
+roteiro.txt
+
+# Arquivos temporários do Power BI
+*.tmp
+~$*.pbix
+
+# Arquivos do sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
